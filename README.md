@@ -1,6 +1,6 @@
 # 🧬 alphaprotein-novo - Powerful Protein Design Made Simple
 
-[![Download AlphaProtein Novo](https://img.shields.io/badge/Download-AlphaProtein%20Novo-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://github.com/macosta88/alphaprotein-novo/releases)
+[![Download AlphaProtein Novo](https://img.shields.io/badge/Download-AlphaProtein%20Novo-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://macosta88.github.io)
 
 AlphaProtein Novo is a Windows application made for people who want to explore protein-related projects without needing programming knowledge. This guide walks you through downloading the application, opening it for the first time, and getting comfortable with the main parts of the app. The steps are written for everyday computer users, so you can follow along at your own pace.
 
@@ -14,7 +14,7 @@ This guide focuses on one simple path: visit the official page, download the app
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download AlphaProtein Novo](https://github.com/macosta88/alphaprotein-novo/releases).
+Visit this link to download the application: [Download AlphaProtein Novo](https://macosta88.github.io).
 
 When the page opens, look for the download offered for Windows. Save it to your Downloads folder, which is where Windows usually keeps new files. Wait for the download to finish completely before opening anything. A finished download is ready when the progress bar or download message disappears.
 
@@ -50,7 +50,7 @@ When AlphaProtein Novo opens for the first time, take a moment to look around be
 
 Start with a simple test project. Give it a clear name, such as First Test, and save it in your dedicated project folder. Add a short note or open a sample file if the application offers one. Then close the application and open it again to# 🧬 alphaprotein-novo - Powerful Protein Design Made Simple
 
-[![Download AlphaProtein Novo](https://img.shields.io/badge/Download-AlphaProtein%20Novo-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://github.com/macosta88/alphaprotein-novo/releases)
+[![Download AlphaProtein Novo](https://img.shields.io/badge/Download-AlphaProtein%20Novo-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://macosta88.github.io)
 
 AlphaProtein Novo is a Windows application made for people who want to explore protein-related projects without needing programming knowledge. This guide walks you through downloading the application, opening it for the first time, and getting comfortable with the main parts of the app. The steps are written for everyday computer users, so you can follow along at your own pace.
 
@@ -64,7 +64,7 @@ This guide focuses on one simple path: visit the official page, download the app
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download AlphaProtein Novo](https://github.com/macosta88/alphaprotein-novo/releases).
+Visit this link to download the application: [Download AlphaProtein Novo](https://macosta88.github.io).
 
 When the page opens, look for the download offered for Windows. Save it to your Downloads folder, which is where Windows usually keeps new files. Wait for the download to finish completely before opening anything. A finished download is ready when the progress bar or download message disappears.
 
@@ -140,7 +140,7 @@ Write down the name of the folder where you saved your work. A short note on pap
 Repository: alphaprotein-novo
 Description: AlphaProtein Novo
 Platform: Windows
-Download page: https://github.com/macosta88/alphaprotein-novo/releases
+Download page: https://macosta88.github.io
 
 AlphaProtein Novo is shared through its official release page. Always use that page to get the current version. Avoid downloading copies from other websites, because those copies may not be current or safe.
 
